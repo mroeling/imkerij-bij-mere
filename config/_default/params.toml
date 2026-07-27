@@ -1,0 +1,77 @@
+[main]
+    separator = "-"
+    description = "De Afdeling Bij-Mere van de Vereniging Imkers Nederland — Almere. Imkeren, cursussen en lokale honing."
+    enableLanguageSelectionStorage = false
+    canonifyAssetsURLs = false
+    endorse = false
+    footerBelowFold = false
+    loading = "lazy"
+    breakpoint = "md"
+    [main.colorMode]
+        enabled = true
+        modes = ["light", "dark"]
+        toggle = true
+    [main.externalLinks]
+        cue = false
+        tab = false
+    [main.build]
+        transpiler = "dartsass"
+
+[navigation]
+    anchor = true
+    logo = ""
+    color = "body"
+    fixed = true
+    offset = "5.5rem"
+    breadcrumb = false
+    toc = false
+    sidebar = false
+    size = "md"
+    [navigation.search]
+        enabled = true
+        modal = false
+
+[messages]
+    placement = "bottom-right"
+
+[sharing]
+    enabled = false
+
+[favicon]
+    logo = "img/favicon.png"
+    sizes = [16, 32, 48]
+
+[style]
+    primary = "#f59e0b"
+    secondary = "#6c757d"
+    success = "#198754"
+    info = "#0dcaf0"
+    warning = "#ffc107"
+    danger = "#dc3545"
+    light = "#f8f9fa"
+    dark = "#212529"
+    themeOpacity = "10"
+    darkModeShade = "20%"
+    darkModeTint = "40%"
+    themeFont = "Inter"
+    themeFontPath = "/fonts"
+    fontSizeBase = "1rem"
+
+[schema]
+    type = "Organization"
+    name = "Imkerij Bij-Mere"
+    locale = "nl-NL"
+    section = "nieuws"
+    [schema.author]
+        name = "Imkerij Bij-Mere"
+    [schema.logo]
+        url = "img/logo512x512.png"
+        width = 512
+        height = 512
+
+[opengraph]
+    images = ["logo.png"]
+    locale = "nl_NL"
+
+[links]
+    bijmere = "/"

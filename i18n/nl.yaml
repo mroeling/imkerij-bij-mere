@@ -1,0 +1,20 @@
+- id: search
+  translation: Zoeken
+- id: home
+  translation: Home
+- id: read_more
+  translation: Lees meer
+- id: tags
+  translation: Tags
+- id: share
+  translation: Delen
+- id: toc
+  translation: Inhoudsopgave
+- id: related
+  translation: Gerelateerd
+- id: posted
+  translation: Geplaatst
+- id: updated
+  translation: Bijgewerkt
+- id: minutes_read
+  translation: minuten lezen

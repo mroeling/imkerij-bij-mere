@@ -1,0 +1,32 @@
+[build]
+  command = 'npm run build'
+  publish = 'public'
+
+  [build.environment]
+    HUGO_ENV = 'production'
+    HUGO_VERSION = '0.158.0'
+    NODE_VERSION = '20'
+    NPM_VERSION = '10'
+
+[context.branch-deploy]
+  command = 'npm run build -- -b $DEPLOY_PRIME_URL'
+
+[context.deploy-preview]
+  command = 'npm run build -- -b $DEPLOY_PRIME_URL'
+
+[dev]
+  autoLaunch = false
+  command = 'npm run start'
+  framework = '#custom'
+  port = 8888
+  publish = 'public'
+  targetPort = 1313
+
+[[headers]]
+  for = '/**'
+
+  [headers.values]
+    X-Content-Type-Options = 'nosniff'
+    X-XSS-Protection = '1; mode=block'
+    Referrer-Policy = 'strict-origin'
+    Strict-Transport-Security = 'max-age=31536000; includeSubDomains; preload'

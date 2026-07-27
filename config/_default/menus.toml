@@ -1,0 +1,29 @@
+[[main]]
+  name = "Home"
+  url = "/"
+  weight = 10
+
+[[main]]
+  name = "Over ons"
+  url = "/over-ons/"
+  weight = 20
+
+[[main]]
+  name = "Bijen & Imkeren"
+  url = "/bijen/"
+  weight = 30
+
+[[main]]
+  name = "Cursussen"
+  url = "/cursussen/"
+  weight = 40
+
+[[main]]
+  name = "Honing"
+  url = "/honing/"
+  weight = 50
+
+[[main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 60
