@@ -4,11 +4,11 @@ description: "Verse lokale honing van Imkerij Bij-Mere in Almere. Puur natuur, r
 lead: "Onze honing wordt geoogst door onze eigen imkers in de regio Almere. Puur, lokaal en zonder toevoegingen."
 sidebar: false
 thumbnail:
-  url: "https://images.unsplash.com/photo-mTNVvQvmoKs?w=800&q=80&fit=crop"
-  author: "Eric Ward"
-  authorURL: "https://unsplash.com/@ericjward"
-  origin: "Unsplash"
-  originURL: "https://unsplash.com"
+  url: "img/honing-thumb.jpg"
+  author: "Arthur Brognoli"
+  authorURL: "https://www.pexels.com/@arthurbrognoli"
+  origin: "Pexels"
+  originURL: "https://www.pexels.com"
 ---
 
 ## Onze honing

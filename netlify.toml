@@ -1,5 +1,5 @@
 [build]
-  command = 'curl -fsSL "https://github.com/sass/dart-sass/releases/download/1.102.0/dart-sass-1.102.0-linux-x64.tar.gz" | tar -xz -C $HOME && export PATH="$HOME/dart-sass:$PATH" && mkdir -p assets/img && cp brand/favicon-512.png assets/img/favicon.png && npm run build'
+  command = 'curl -fsSL "https://github.com/sass/dart-sass/releases/download/1.102.0/dart-sass-1.102.0-linux-x64.tar.gz" | tar -xz -C $HOME && export PATH="$HOME/dart-sass:$PATH" && mkdir -p assets/img && cp brand/favicon-512.png assets/img/favicon.png && curl -sL "https://images.pexels.com/photos/4247163/pexels-photo-4247163.jpeg?auto=compress&cs=tinysrgb&w=800" -o assets/img/bijen-thumb.jpg && curl -sL "https://images.pexels.com/photos/4247092/pexels-photo-4247092.jpeg?auto=compress&cs=tinysrgb&w=800" -o assets/img/cursussen-thumb.jpg && curl -sL "https://images.pexels.com/photos/2260933/pexels-photo-2260933.jpeg?auto=compress&cs=tinysrgb&w=800" -o assets/img/honing-thumb.jpg && npm run build'
   publish = 'public'
 
   [build.environment]

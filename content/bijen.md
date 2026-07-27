@@ -4,11 +4,11 @@ description: "Alles over bijen, imkeren en bijenhouderij. Tips, advies en inform
 lead: "Ontdek de fascinerende wereld van bijen en leer alles over de imkerij."
 sidebar: false
 thumbnail:
-  url: "https://images.unsplash.com/photo-OFEvgVfr6iU?w=800&q=80&fit=crop"
-  author: "Damien TUPINIER"
-  authorURL: "https://unsplash.com/@dxt"
-  origin: "Unsplash"
-  originURL: "https://unsplash.com"
+  url: "img/bijen-thumb.jpg"
+  author: "Glazun0v"
+  authorURL: "https://www.pexels.com/@glazun0v"
+  origin: "Pexels"
+  originURL: "https://www.pexels.com"
 ---
 
 ## De bij: een bijzonder insect

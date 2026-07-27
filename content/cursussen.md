@@ -4,11 +4,11 @@ description: "Leer imkeren bij Imkerij Bij-Mere in Almere. Cursussen voor beginn
 lead: "Wilt u leren imkeren? Wij bieden praktische cursussen aan voor iedereen die met bijen aan de slag wil."
 sidebar: false
 thumbnail:
-  url: "https://images.unsplash.com/photo-h08D1COdhBc?w=800&q=80&fit=crop"
-  author: "Annie Spratt"
-  authorURL: "https://unsplash.com/@anniespratt"
-  origin: "Unsplash"
-  originURL: "https://unsplash.com"
+  url: "img/cursussen-thumb.jpg"
+  author: "Glazun0v"
+  authorURL: "https://www.pexels.com/@glazun0v"
+  origin: "Pexels"
+  originURL: "https://www.pexels.com"
 ---
 
 ## Beginnerscursus Imkeren

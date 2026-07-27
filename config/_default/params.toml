@@ -20,7 +20,7 @@
 [navigation]
     anchor = true
     logo = "img/logo.svg"
-    logo-height = 40
+    logo-height = 36
     color = "body"
     fixed = true
     offset = "5.5rem"

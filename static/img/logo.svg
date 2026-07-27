@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="1040" height="280" role="img" aria-label="Imkerij Bij-mere Almere">
-  <g transform="translate(8,20)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 56" width="860" height="112" role="img" aria-label="Imkerij Bij-mere Almere">
+  <g transform="translate(0,0) scale(0.56)">
     <circle cx="50" cy="50" r="50" fill="#7FC2D2"></circle>
 
     <g fill="#FFFFFF" fill-opacity="0.3" stroke="#17171A" stroke-width="1.8" stroke-linejoin="round">
@@ -16,18 +16,13 @@
     <circle cx="67" cy="13" r="2.4" fill="#17171A"></circle>
     <ellipse cx="50" cy="27" rx="10" ry="8.5" fill="#17171A"></ellipse>
     <ellipse cx="50" cy="38" rx="12.5" ry="8.5" fill="#17171A"></ellipse>
-    <clipPath id="abdomenLogo"><path d="M50,33 C63,33 68.5,44 66.5,58 C64.5,72 56,82 50,91 C44,82 35.5,72 33.5,58 C31.5,44 37,33 50,33 Z"></path></clipPath>
+    <clipPath id="abdH"><path d="M50,33 C63,33 68.5,44 66.5,58 C64.5,72 56,82 50,91 C44,82 35.5,72 33.5,58 C31.5,44 37,33 50,33 Z"></path></clipPath>
     <path d="M50,33 C63,33 68.5,44 66.5,58 C64.5,72 56,82 50,91 C44,82 35.5,72 33.5,58 C31.5,44 37,33 50,33 Z" fill="#FFC93C"></path>
-    <g clip-path="url(#abdomenLogo)" fill="#17171A">
-      <rect x="28" y="42" width="44" height="8"></rect>
-      <rect x="28" y="56" width="44" height="8"></rect>
-      <rect x="28" y="70" width="44" height="24"></rect>
-    </g>
+    <g clip-path="url(#abdH)" fill="#17171A"><rect x="28" y="42" width="44" height="8"></rect><rect x="28" y="56" width="44" height="8"></rect><rect x="28" y="70" width="44" height="24"></rect></g>
   </g>
-  <g font-family="'DM Sans','DM Sans Variable',Helvetica,Arial,sans-serif">
-    <text x="140" y="82" font-size="62" font-weight="700" letter-spacing="-1.8" fill="#17171A">Bij-mere</text>
-    <rect x="142" y="98" width="86" height="24" rx="3" fill="#FFC93C"></rect>
-    <text x="152" y="115" font-size="13" font-weight="500" letter-spacing="2.2" fill="#17171A">IMKERIJ</text>
-    <text x="240" y="115" font-size="13" font-weight="500" letter-spacing="2.2" fill="#4A7B87">ALMERE</text>
+  <g font-family="'DM Sans',Helvetica,Arial,sans-serif">
+    <text x="70" y="37" font-size="30" font-weight="700" letter-spacing="-0.9" fill="#17171A">Bij-mere</text>
+    <rect x="212" y="17" width="1" height="20" fill="#D9D9D4"></rect>
+    <text x="228" y="34" font-size="12" font-weight="500" letter-spacing="2.6" fill="#4A7B87">IMKERIJ ALMERE</text>
   </g>
 </svg>

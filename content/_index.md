@@ -9,7 +9,7 @@ content_blocks:
         Wij zijn een actieve imkervereniging in Almere. Wij houden ons bezig met imkeren, geven cursussen en verkopen verse lokale honing.
       width: 7
     illustration:
-      image: "/img/beeldmerk.svg"
+      image: "/img/logo.svg"
       width: 5
     background:
       color: primary
