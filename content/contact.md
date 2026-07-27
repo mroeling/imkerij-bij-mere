@@ -31,7 +31,34 @@ Wij houden regelmatig bijeenkomsten voor leden en geïnteresseerden. Wilt u een 
 
 ## Stuur ons een bericht
 
-{{< contact-form >}}
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="max-width:560px">
+  <input type="hidden" name="form-name" value="contact" />
+  <p style="display:none"><label>Niet invullen: <input name="bot-field" /></label></p>
+  <p>
+    <label><strong>Naam</strong><br>
+    <input type="text" name="naam" required style="width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px" /></label>
+  </p>
+  <p>
+    <label><strong>E-mailadres</strong><br>
+    <input type="email" name="email" required style="width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px" /></label>
+  </p>
+  <p>
+    <label><strong>Onderwerp</strong><br>
+    <select name="onderwerp" style="width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px">
+      <option>Algemene vraag</option>
+      <option>Honing bestellen</option>
+      <option>Cursus aanmelden</option>
+      <option>Lidmaatschap</option>
+    </select></label>
+  </p>
+  <p>
+    <label><strong>Bericht</strong><br>
+    <textarea name="bericht" rows="5" required style="width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px"></textarea></label>
+  </p>
+  <p>
+    <button type="submit" style="background:#f59e0b;color:#fff;border:none;padding:10px 24px;border-radius:4px;cursor:pointer;font-size:1rem">Verstuur bericht</button>
+  </p>
+</form>
 
 ---
 
