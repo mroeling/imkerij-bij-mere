@@ -23,21 +23,23 @@ content_blocks:
     justify: center
 
   - _bookshop_name: cards
-    title: Wat wij doen
-    cards:
+    heading:
+      title: Wat wij doen
+    elements:
       - title: Imkeren
-        description: Leer alles over de fascinerende wereld van bijen en imkeren. Wij delen kennis en ervaring met enthousiastelingen.
+        content: Leer alles over de fascinerende wereld van bijen en imkeren. Wij delen kennis en ervaring met enthousiastelingen.
         icon: fas bug
-        url: /bijen/
+        link: /bijen/
       - title: Cursussen
-        description: Wil jij leren imkeren? Wij bieden cursussen aan voor beginners en gevorderden in de regio Almere.
+        content: Wil jij leren imkeren? Wij bieden cursussen aan voor beginners en gevorderden in de regio Almere.
         icon: fas graduation-cap
-        url: /cursussen/
+        link: /cursussen/
       - title: Honing
-        description: Verse, lokale honing rechtstreeks van de imker. Puur natuur, zonder toevoegingen, uit de regio Almere.
+        content: Verse, lokale honing rechtstreeks van de imker. Puur natuur, zonder toevoegingen, uit de regio Almere.
         icon: fas jar
-        url: /honing/
-    color: secondary
-    subtle: true
+        link: /honing/
+    background:
+      color: secondary
+      subtle: true
     orientation: horizontal
 ---
