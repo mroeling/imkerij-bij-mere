@@ -1,0 +1,15 @@
+// Fix hero illustration: the block wraps the image in an inner col-6 inside the
+// already-constrained illustration column, resulting in a tiny rendered size.
+// Override to let the image fill its column.
+.hero-image-container {
+    > div[class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
+
+    img.hero-image {
+        width: 100%;
+        height: auto;
+    }
+}
