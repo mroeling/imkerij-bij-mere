@@ -19,9 +19,15 @@ timeout = "180s"
     [markup.goldmark.renderer]
       unsafe = true
 
-languageCode = "nl"
+languageCode = "nl-NL"
 defaultContentLanguage = "nl"
 defaultContentLanguageInSubdir = false
+
+[languages]
+  [languages.nl]
+    languageCode = "nl-NL"
+    languageName = "Nederlands"
+    weight = 1
 
 [outputFormats]
   [outputFormats.netlify]
