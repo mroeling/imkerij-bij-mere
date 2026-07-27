@@ -3,6 +3,12 @@ title: "Bijen & Imkeren"
 description: "Alles over bijen, imkeren en bijenhouderij. Tips, advies en informatie van ervaren imkers uit de regio Almere."
 lead: "Ontdek de fascinerende wereld van bijen en leer alles over de imkerij."
 sidebar: false
+thumbnail:
+  url: "https://images.unsplash.com/photo-OFEvgVfr6iU?w=800&q=80&fit=crop"
+  author: "Damien TUPINIER"
+  authorURL: "https://unsplash.com/@dxt"
+  origin: "Unsplash"
+  originURL: "https://unsplash.com"
 ---
 
 ## De bij: een bijzonder insect

@@ -77,8 +77,8 @@ Nog toe te voegen aan de site als afbeeldingen zijn gedownload.
 - [x] GitHub repo aangemaakt: github.com/mroeling/imkerij-bij-mere
 - [x] Hugo site scaffolded met Hinode-thema
 - [x] Content pagina's geschreven (NL)
-- [ ] **Bestanden pushen naar GitHub** (zie "Git Push" hieronder)
-- [ ] Repo koppelen aan Netlify
+- [x] Bestanden gepusht naar GitHub
+- [x] Repo gekoppeld aan Netlify — live op https://imkerij-bij-mere.netlify.app
 - [ ] Eigen domein registreren
 - [ ] Domein instellen in Netlify + DNS-records bij registrar
 - [ ] Afbeeldingen toevoegen (Unsplash/Pexels)
