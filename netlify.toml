@@ -6,7 +6,7 @@
     DART_SASS_VERSION = '1.98.0'
     HUGO_ENV = 'production'
     HUGO_VERSION = '0.161.1'
-    NODE_VERSION = '20'
+    NODE_VERSION = '22'
     NPM_VERSION = '10'
 
 [context.branch-deploy]
