@@ -10,8 +10,14 @@ enableInlineShortcodes = true
 summaryLength = 20
 
 ignoreErrors = ["error-remote-getjson"]
+ignoreLogs = ["warning-goldmark-raw-html"]
 
 timeout = "180s"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
 
 languageCode = "nl"
 defaultContentLanguage = "nl"
