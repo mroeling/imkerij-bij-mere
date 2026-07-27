@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="Imkerij Bij-mere">
+  <circle cx="50" cy="50" r="50" fill="#7FC2D2"></circle>
+
+  <g fill="#FFFFFF" fill-opacity="0.3" stroke="#17171A" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M45,39 C33,24 12,21 8,29 C4,37 25,47 45,39 Z"></path>
+    <path d="M45,46 C33,53 16,59 13,53 C10,47 28,41 45,46 Z"></path>
+    <path d="M55,39 C67,24 88,21 92,29 C96,37 75,47 55,39 Z"></path>
+    <path d="M55,46 C67,53 84,59 87,53 C90,47 72,41 55,46 Z"></path>
+  </g>
+  <g fill="none" stroke="#17171A" stroke-width="1.7" stroke-linecap="round">
+    <path d="M47,30 C43,22 38,17 34,14"></path>
+    <path d="M53,30 C57,22 62,17 66,14"></path>
+  </g>
+  <circle cx="33" cy="13" r="2.4" fill="#17171A"></circle>
+  <circle cx="67" cy="13" r="2.4" fill="#17171A"></circle>
+  <ellipse cx="50" cy="27" rx="10" ry="8.5" fill="#17171A"></ellipse>
+  <ellipse cx="50" cy="38" rx="12.5" ry="8.5" fill="#17171A"></ellipse>
+  <clipPath id="abdomen"><path d="M50,33 C63,33 68.5,44 66.5,58 C64.5,72 56,82 50,91 C44,82 35.5,72 33.5,58 C31.5,44 37,33 50,33 Z"></path></clipPath>
+  <path d="M50,33 C63,33 68.5,44 66.5,58 C64.5,72 56,82 50,91 C44,82 35.5,72 33.5,58 C31.5,44 37,33 50,33 Z" fill="#FFC93C"></path>
+  <g clip-path="url(#abdomen)" fill="#17171A">
+    <rect x="28" y="42" width="44" height="8"></rect>
+    <rect x="28" y="56" width="44" height="8"></rect>
+    <rect x="28" y="70" width="44" height="24"></rect>
+  </g>
+</svg>

@@ -81,8 +81,11 @@ Nog toe te voegen aan de site als afbeeldingen zijn gedownload.
 - [x] Repo gekoppeld aan Netlify — live op https://imkerij-bij-mere.netlify.app
 - [ ] Eigen domein registreren
 - [ ] Domein instellen in Netlify + DNS-records bij registrar
-- [ ] Afbeeldingen toevoegen (Unsplash/Pexels)
-- [ ] Contactformulier testen (Netlify Forms of Formspree)
+- [x] Afbeeldingen toegevoegd (Unsplash thumbnails op bijen/cursussen/honing pagina's)
+- [x] Brand: logo, favicon, kleuren (#FFC93C / #7FC2D2), DM Sans font toegevoegd
+- [ ] Eigen domein registreren
+- [ ] Domein instellen in Netlify + DNS-records bij registrar
+- [ ] Contactformulier testen na volgende push (data-netlify="true", actie → /contact/bedankt/)
 
 ---
 

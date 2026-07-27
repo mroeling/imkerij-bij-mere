@@ -19,7 +19,8 @@
 
 [navigation]
     anchor = true
-    logo = ""
+    logo = "img/logo.svg"
+    logo-height = 40
     color = "body"
     fixed = true
     offset = "5.5rem"
@@ -42,8 +43,8 @@
     sizes = [16, 32, 48]
 
 [style]
-    primary = "#f59e0b"
-    secondary = "#6c757d"
+    primary = "#FFC93C"
+    secondary = "#7FC2D2"
     success = "#198754"
     info = "#0dcaf0"
     warning = "#ffc107"
@@ -53,8 +54,8 @@
     themeOpacity = "10"
     darkModeShade = "20%"
     darkModeTint = "40%"
-    themeFont = "Inter"
-    themeFontPath = "/fonts"
+    themeFont = "DM Sans"
+    themeFontPath = "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
     fontSizeBase = "1rem"
 
 [schema]
