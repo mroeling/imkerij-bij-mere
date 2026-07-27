@@ -7,10 +7,10 @@ content_blocks:
       title: Welkom bij Imkerij Bij-Mere
       content: |-
         Wij zijn een actieve imkervereniging in Almere. Wij houden ons bezig met imkeren, geven cursussen en verkopen verse lokale honing.
-      width: 7
+      width: 6
     illustration:
       image: "/img/bijmere-logo.svg"
-      width: 5
+      width: 6
     background:
       color: primary
       subtle: true
