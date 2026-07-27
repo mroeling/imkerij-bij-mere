@@ -31,7 +31,7 @@ Wij houden regelmatig bijeenkomsten voor leden en geïnteresseerden. Wilt u een 
 
 ## Stuur ons een bericht
 
-<form name="contact" method="POST" action="/contact/bedankt/" data-netlify="true" netlify-honeypot="bot-field" style="max-width:560px">
+<form name="contact" method="POST" action="/contact/bedankt/" netlify netlify-honeypot="bot-field" style="max-width:560px">
   <input type="hidden" name="form-name" value="contact" />
   <p style="display:none"><label>Niet invullen: <input name="bot-field" /></label></p>
   <p>
