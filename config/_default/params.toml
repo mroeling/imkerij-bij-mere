@@ -63,8 +63,15 @@
     name = "Imkerij Bij-Mere"
     locale = "nl-NL"
     section = "nieuws"
+    # Lege waarden overschrijven de standaard links van het Hinode-thema
+    twitter = ""
+    linkedin = ""
+    github = ""
     [schema.author]
         name = "Imkerij Bij-Mere"
+        twitter = ""
+        linkedin = ""
+        github = ""
     [schema.logo]
         url = "img/logo512x512.png"
         width = 512

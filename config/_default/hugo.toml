@@ -2,7 +2,7 @@ title = "Imkerij Bij-Mere"
 copyright = "Copyright © 2024 - 2026 De Afdeling Bij-Mere van de Vereniging Imkers Nederland."
 enableGitInfo = false
 
-baseURL = "/"
+baseURL = "https://bij-mere.nl/"
 canonifyURLs = false
 enableEmoji = true
 enableRobotsTXT = true
@@ -85,6 +85,8 @@ home = ["HTML", "RSS", "REDIR", "netlify", "server"]
     keepWhitespace = true
 
 [module]
+  # Modules via de Go module proxy downloaden (geen git nodig tijdens de build)
+  proxy = "https://proxy.golang.org,direct"
   [module.hugoVersion]
     extended = true
     min = "0.136.3"

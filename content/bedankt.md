@@ -2,6 +2,9 @@
 title: "Bedankt voor uw bericht"
 description: "Wij hebben uw bericht ontvangen en nemen zo snel mogelijk contact met u op."
 sidebar: false
+robots: "noindex, follow"
+sitemap:
+  disable: true
 ---
 
 ## Bedankt!
